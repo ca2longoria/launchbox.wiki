@@ -1,15 +1,17 @@
 ### What launchbox is for
 
+Launching EC2 instances with extreme prejudice (toward convenience).
+
 ### Version progress
 
-#### v0.0_3.5_9.16
+#### v0.0_5.5_16.16
 
 Working toward minor version 1
-- [ ] boto3 source
+- [x] boto3 source
   - [x] create ec2 instance
-  - [ ] start ec2 instance
-  - [ ] stop ec2 instance
-  - [ ] terminate ec2 instance
+  - [x] start ec2 instance
+  - [x] stop ec2 instance
+  - [x] terminate ec2 instance
 - [x] Action class matters
   - [x] Action schema
   - [x] table of classes, added to dynamically
@@ -20,9 +22,20 @@ Working toward minor version 1
   - [x] config args to file paths
   - [x] conversion of file path to Config object
   - [x] passing config objects into specified Action
-- [ ] Action subclass per boto3 ec2 instance task
+- [x] Action subclass per boto3 ec2 instance task
   - [x] create
-  - [ ] start
-  - [ ] stop
-  - [ ] terminate
+  - [x] start
+  - [x] stop
+  - [x] terminate
     - note, this one will need some double- or triple-checking
+    - double-checking using name passed in as `<Launch-instance>.terminate(name)`
+
+#### v0.1_0.2_0.4
+
+Working toward minor version 2
+- [ ] get network connecting to newly started instance
+  - [ ] ENC or something, Elastic Network Connection I think?
+  - [ ] auto-create one on new instance if specified in profile config file
+- [ ] buildup steps on start
+  - [ ] packages specified in config file
+  - [ ] packages actually install
