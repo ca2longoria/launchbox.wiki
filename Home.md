@@ -30,12 +30,21 @@ Working toward minor version 1
     - note, this one will need some double- or triple-checking
     - double-checking using name passed in as `<Launch-instance>.terminate(name)`
 
-#### v0.1_0.2_0.4
+#### v0.1_0.2_0.5
 
 Working toward minor version 2
 - [ ] get network connecting to newly started instance
   - [ ] ENC or something, Elastic Network Connection I think?
   - [ ] auto-create one on new instance if specified in profile config file
 - [ ] buildup steps on start
+  - [ ] class or function for profile config to startup user script
   - [ ] packages specified in config file
   - [ ] packages actually install
+
+#### Future versions
+- major version 1
+  - [ ] proper logging
+    - [ ] inclusion of logging module
+    - [ ] regular application within the config and action classes
+  - [ ] call Lambda function from phone or www-facing API
+    - [ ] all actions callable this way
