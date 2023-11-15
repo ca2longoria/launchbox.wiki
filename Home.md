@@ -30,16 +30,25 @@ Working toward minor version 1
     - note, this one will need some double- or triple-checking
     - double-checking using name passed in as `<Launch-instance>.terminate(name)`
 
-#### v0.1_0.2_0.5
+#### v0.1_4.4_6.6
 
 Working toward minor version 2
-- [ ] get network connecting to newly started instance
-  - [ ] ENC or something, Elastic Network Connection I think?
-  - [ ] auto-create one on new instance if specified in profile config file
-- [ ] buildup steps on start
-  - [ ] class or function for profile config to startup user script
-  - [ ] packages specified in config file
-  - [ ] packages actually install
+- [x] get network connecting to newly started instance
+  - [x] ~ENC or something, Elastic Network Connection I think?~
+    - this wasn't it; it was a Subnet auto-assign public ipv4 setting
+  - [x] auto-create one on new instance if specified in profile config file
+    - new Subnet with autoassign works for public internet connection
+- [x] buildup steps, packages
+  - [x] packages specified in config file
+  - [x] packages actually install
+- [x] buildup steps, git
+  - [x] git clone working
+    - [x] https
+    - [x] ssh
+      - need this to pull private github repositories
+- [x] BUGS
+  - [x] terminate() fails when it selects certain instances
+    - terminated and shutting-down instances now ignored
 
 #### Future versions
 - major version 1
